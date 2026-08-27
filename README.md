@@ -8,7 +8,7 @@ Nombre y apellido: Nicolas Fernandez
 
 ## Titulo de la galeria
 
-"Pixel Guardado - Mi coleccion de videojuegos"
+"Mi coleccion de videojuegos"
 
 ## Tema elegido
 
